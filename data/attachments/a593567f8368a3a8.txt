@@ -1,6 +1,0 @@
-2026-12-01 18:29:37.928 | INFO     | pages.base_page:open:11 - 打开页面,https://example.com/login
-2026-12-01 18:29:38.005 | INFO     | pages.base_page:fill:19 - 填充输入框:用户名输入框,内容:nonexistent
-2026-12-01 18:30:09.261 | INFO     | pages.base_page:open:11 - 打开页面,https://example.com/login
-2026-12-01 18:30:09.333 | INFO     | pages.base_page:fill:19 - 填充输入框:用户名输入框,内容:nonexistent
-2026-12-01 18:30:40.581 | INFO     | pages.base_page:open:11 - 打开页面,https://example.com/login
-2026-12-01 18:30:40.667 | INFO     | pages.base_page:fill:19 - 填充输入框:用户名输入框,内容:nonexistent
