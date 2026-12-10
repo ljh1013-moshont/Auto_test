@@ -1,0 +1,6 @@
+2026-12-10 16:22:09.279 | INFO     | pages.base_page:open:11 - 打开页面,https://example.com/login
+2026-12-10 16:22:09.337 | INFO     | pages.base_page:fill:19 - 填充输入框:用户名输入框,内容:admin
+2026-12-10 16:22:40.536 | INFO     | pages.base_page:open:11 - 打开页面,https://example.com/login
+2026-12-10 16:22:40.591 | INFO     | pages.base_page:fill:19 - 填充输入框:用户名输入框,内容:admin
+2026-12-10 16:23:11.751 | INFO     | pages.base_page:open:11 - 打开页面,https://example.com/login
+2026-12-10 16:23:11.807 | INFO     | pages.base_page:fill:19 - 填充输入框:用户名输入框,内容:admin
