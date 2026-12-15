@@ -1,2 +1,0 @@
-2026-12-14 16:40:15.144 | INFO     | pages.base_page:open:11 - 打开页面,https://example.com/login
-2026-12-14 16:40:16.340 | INFO     | pages.base_page:open:11 - 打开页面,https://example.com/login
