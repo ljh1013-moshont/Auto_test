@@ -1,1 +1,0 @@
-2026-12-24 08:05:43.928 | INFO     | pages.base_page:open:11 - 打开页面,https://example.com/login
