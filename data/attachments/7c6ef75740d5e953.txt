@@ -1,0 +1,6 @@
+2027-01-01 09:11:19.976 | INFO     | pages.base_page:open:11 - 打开页面,https://example.com/login
+2027-01-01 09:11:20.047 | INFO     | pages.base_page:fill:19 - 填充输入框:用户名输入框,内容:nonexistent
+2027-01-01 09:11:51.255 | INFO     | pages.base_page:open:11 - 打开页面,https://example.com/login
+2027-01-01 09:11:51.325 | INFO     | pages.base_page:fill:19 - 填充输入框:用户名输入框,内容:nonexistent
+2027-01-01 09:12:22.532 | INFO     | pages.base_page:open:11 - 打开页面,https://example.com/login
+2027-01-01 09:12:22.611 | INFO     | pages.base_page:fill:19 - 填充输入框:用户名输入框,内容:nonexistent
