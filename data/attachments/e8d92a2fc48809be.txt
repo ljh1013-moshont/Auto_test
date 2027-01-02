@@ -1,0 +1,4 @@
+2027-01-02 08:49:33.717 | INFO     | pages.base_page:open:11 - 打开页面,https://example.com/login
+2027-01-02 08:49:33.763 | INFO     | pages.base_page:fill:19 - 填充输入框:用户名输入框,内容:admin
+2027-01-02 08:50:04.957 | INFO     | pages.base_page:open:11 - 打开页面,https://example.com/login
+2027-01-02 08:50:04.998 | INFO     | pages.base_page:fill:19 - 填充输入框:用户名输入框,内容:admin
