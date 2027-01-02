@@ -1,3 +1,0 @@
-2027-01-02 08:44:53.349 | INFO     | pages.base_page:open:11 - 打开页面,https://example.com/login
-2027-01-02 08:44:54.472 | INFO     | pages.base_page:open:11 - 打开页面,https://example.com/login
-2027-01-02 08:44:55.566 | INFO     | pages.base_page:open:11 - 打开页面,https://example.com/login
